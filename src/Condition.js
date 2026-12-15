@@ -30,7 +30,7 @@ class Condition extends Component {
                     onChange={event => this.handleInputChange(event.target.value) }
                     className="App-margin select"
                 >
-                    <option value="">Select the condition</option>
+                    <option value="">Select a condition</option>
                     {options}
                 </select>
             </div>

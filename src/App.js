@@ -76,7 +76,7 @@ class App extends Component {
         return (
             <div className="App">
                 <div className="App-header">
-                    <h2>Select your humor</h2>
+                    <h2>Select your mood</h2>
                     <div>
                         <Humor
                             humor='bad'
@@ -109,7 +109,7 @@ class App extends Component {
                 {this.state.humor &&
                 <form onSubmit={this.handleSubmit}>
                     <p className="App-intro">
-                        <small>Select the options</small>
+                        <small>Select your options</small>
                     </p>
 
                     <div>
@@ -119,9 +119,9 @@ class App extends Component {
                             onChange={event => {this.handleInputChange(event); this.setState({list: []})}}
                             className="App-margin select"
                         >
-                            <option value="">Select the Type</option>
+                            <option value="">Select a type</option>
                             <option value="movie">Movies</option>
-                            <option value="tv">Tv Series</option>
+                            <option value="tv">TV Series</option>
                         </select>
                     </div>
                     <div>
@@ -136,7 +136,7 @@ class App extends Component {
 
                     {(this.state.humor && this.state.condition && this.state.type) &&
                         <SButton
-                            name="Send"
+                            name="Search"
                             size="small"
                             onClick={(e) => this.handleSubmit(e)}
                         />

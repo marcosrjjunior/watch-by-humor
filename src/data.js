@@ -1,4 +1,4 @@
-export const apiKey = process.env.REACT_APP_API;
+export const apiKey = process.env.REACT_APP_MOVIEDB;
 
 export const data = {
     "excited": {
@@ -9,7 +9,7 @@ export const data = {
             "keywords": "",
         },
         "no": {
-            "msg": 'I want to keep my focus',
+            "msg": 'I want to stay focused',
             "genres": "80",
             "keywords": "",
         },
@@ -37,7 +37,7 @@ export const data = {
             "keywords": "",
         },
         "no": {
-            "msg": 'keep lazy',
+            "msg": 'I want to stay lazy',
             "genres": "36",
             "keywords": "",
         },
@@ -60,7 +60,7 @@ export const data = {
     "angry": {
         "options": ["yes", "no"],
         "yes": {
-            "msg": 'Not hold grudge',
+            "msg": "I don't want to hold a grudge",
             "genres": "9648",
             "keywords": "",
         },

@@ -1,6 +1,6 @@
-## Watch by humor 
+## Watch by Humor
 
-Watch the best movies and tv series with your current humor.  
+Watch the best movies and TV series for your current mood.  
 
 ## Quick Overview
 
@@ -12,4 +12,4 @@ npm install && npm start
 
 Then open [http://localhost:3000/](http://localhost:3000/) to see the app.  
 
-I created to study a little about pwa.
+I created this project to learn a little about PWAs (Progressive Web Apps).
