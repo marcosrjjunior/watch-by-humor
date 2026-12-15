@@ -5,14 +5,18 @@
   max-width: 55vh;
   min-height: 20vh;
   border-radius: 4px;
-  box-shadow: 0 15px 35px rgba(50, 50, 90, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
-  transition: .6s ease;
+  box-shadow:
+    0 15px 35px rgba(50, 50, 90, 0.1),
+    0 5px 15px rgba(0, 0, 0, 0.07);
+  transition: 0.6s ease;
   background: #222;
   text-align: center;
 }
 
 .TitleItem:hover {
-  box-shadow: 0 18px 35px rgba(50, 50, 90, 0.1), 0 8px 15px rgba(0, 0, 0, 0.07);
+  box-shadow:
+    0 18px 35px rgba(50, 50, 90, 0.1),
+    0 8px 15px rgba(0, 0, 0, 0.07);
   transform: translateY(-1px);
 }
 
@@ -21,8 +25,17 @@
   max-height: 100%;
 }
 
-.TitleItem .poster {
+.TitleItem .poster-button {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: none;
   cursor: pointer;
+}
+
+.TitleItem .poster {
   border-radius: 4px 4px 0 0;
   max-width: 100%;
   max-height: 100%;
@@ -37,11 +50,11 @@
 
 /*TitleItem h2 featured*/
 .TitleItem h2 {
-  font-size: .4rem;
-  color: #A0A6AB;
+  font-size: 0.4rem;
+  color: #a0a6ab;
   letter-spacing: 2px;
   text-transform: uppercase;
-  font-family: "Open Sans", sans-serif;
+  font-family: 'Open Sans', sans-serif;
   font-weight: 700;
   margin-bottom: 10px;
 }
@@ -51,16 +64,16 @@
   margin-top: 2vh;
   margin-bottom: 2vh;
   border: 0;
-  border-bottom: 1px solid #E6E9EC;
+  border-bottom: 1px solid #e6e9ec;
 }
 
 .TitleItem p {
-  margin: .5vh 4vw;
+  margin: 0.5vh 4vw;
   text-align: center;
-  color: #A0A6AB;
-  font-family: "Playfair Display", serif;
+  color: #a0a6ab;
+  font-family: 'Playfair Display', serif;
   font-weight: 400;
-  font-size: .9rem;
+  font-size: 0.9rem;
   line-height: 1.25rem;
   /*font-family: "Playfair Display", serif;*/
 }
@@ -78,10 +91,10 @@
   line-height: 20px;
   border-radius: 4px;
   padding: 8px 8px;
-  letter-spacing: .02rem;
-  background: #664EF7;
-  color:white;
-  font-family: "Open Sans", sans-serif;
-  font-size:1rem;
+  letter-spacing: 0.02rem;
+  background: #664ef7;
+  color: white;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem;
   margin: 20px auto;
 }

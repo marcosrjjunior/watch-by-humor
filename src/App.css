@@ -23,8 +23,12 @@
 }
 
 @keyframes App-logo-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 a {
@@ -40,13 +44,13 @@ a {
   line-height: 3;
   background: #2c3e50;
   overflow: hidden;
-  border-radius: .25em;
+  border-radius: 0.25em;
 }
 select {
   width: 100%;
   height: 100%;
   margin: 0;
-  padding: 0 0 0 .5em;
+  padding: 0 0 0 0.5em;
   color: #fff;
   cursor: pointer;
 }
@@ -70,9 +74,9 @@ select::-ms-expand {
 }
 
 .select::after {
-  -webkit-transition: .25s all ease;
-  -o-transition: .25s all ease;
-  transition: .25s all ease;
+  -webkit-transition: 0.25s all ease;
+  -o-transition: 0.25s all ease;
+  transition: 0.25s all ease;
 }
 
 @media (max-width: 745px) {
@@ -80,4 +84,3 @@ select::-ms-expand {
     height: 260px;
   }
 }
-

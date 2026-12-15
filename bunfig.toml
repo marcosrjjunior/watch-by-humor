@@ -1,0 +1,17 @@
+[fmt]
+printWidth = 80
+tabWidth = 2
+singleQuote = true
+trailingComma = "all"
+semi = false
+arrowParens = "avoid"
+endOfLine = "lf"
+ignorePatterns = [
+  ".next",
+  ".vscode",
+  ".yarn",
+  "node_modules",
+  "*.lock",
+  "next-env.d.ts",
+  ".agents",
+]
