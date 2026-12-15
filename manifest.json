@@ -1,21 +1,21 @@
 {
-  "name": "Watch by humor",
-  "short_name": "Movie humor",
+  "name": "Watch by Humor",
+  "short_name": "Movie Humor",
   "icons": [
-    {  
-      "src": "/watch-by-humor/movie-128x128.png",  
-      "sizes": "128x128",  
-      "type": "image/png"  
+    {
+      "src": "movie-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png"
     },
-    {  
-      "src": "/watch-by-humor/movie-192x192.png",  
-      "sizes": "192x192",  
-      "type": "image/png"  
+    {
+      "src": "movie-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
     },
-    {  
-      "src": "/watch-by-humor/movie-512x512.png",  
-      "sizes": "512x512",  
-      "type": "image/png"  
+    {
+      "src": "movie-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ],
   "start_url": "./index.html",
